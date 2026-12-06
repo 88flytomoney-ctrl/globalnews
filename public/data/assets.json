@@ -1,9 +1,9 @@
 [
   {
     "name": "Bitcoin (USD)",
-    "current": 43697.8516,
-    "prev5d": 59535.6602,
-    "pctChange": -26.6,
+    "current": 46080.6406,
+    "prev5d": 59621.582,
+    "pctChange": -22.71,
     "isForex": false
   },
   {
@@ -29,16 +29,16 @@
   },
   {
     "name": "100 JPY to HKD",
-    "current": 0.0487,
-    "prev5d": 0.0492,
-    "pctChange": -1.06,
+    "current": 0.0485,
+    "prev5d": 0.0491,
+    "pctChange": -1.11,
     "isForex": true
   },
   {
     "name": "100 HKD to EUR",
-    "current": 0.118,
-    "prev5d": 0.1163,
-    "pctChange": 1.46,
+    "current": 0.1179,
+    "prev5d": 0.1168,
+    "pctChange": 0.92,
     "isForex": true
   }
 ]
