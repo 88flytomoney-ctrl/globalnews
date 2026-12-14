@@ -1,50 +1,402 @@
 {
-  "generatedAt": "2026-12-13T22:30:29.352985+00:00",
+  "generatedAt": "2026-12-14T22:30:24.417705+00:00",
   "assets": [
     {
       "name": "Bitcoin (USD)",
-      "current": 47710.8203,
-      "prev5d": 47297.5195,
-      "pctChange": 0.87,
+      "current": 46289.1016,
+      "prev5d": 50420.1289,
+      "pctChange": -8.19,
       "isForex": false
     },
     {
       "name": "Gold Futures",
-      "current": 3743.7,
-      "prev5d": 3783.3,
-      "pctChange": -1.05,
+      "current": 3686.5,
+      "prev5d": 3784.8,
+      "pctChange": -2.6,
       "isForex": false
     },
     {
       "name": "Crude Oil WTI",
-      "current": 77.2,
-      "prev5d": 83.15,
-      "pctChange": -7.16,
+      "current": 77.31,
+      "prev5d": 81.59,
+      "pctChange": -5.25,
       "isForex": false
     },
     {
       "name": "100 HKD to CNY",
-      "current": 0.8534,
+      "current": 0.8542,
       "prev5d": 0.8515,
-      "pctChange": 0.22,
+      "pctChange": 0.32,
       "isForex": true
     },
     {
       "name": "100 JPY to HKD",
-      "current": 0.0483,
+      "current": 0.0482,
       "prev5d": 0.0487,
-      "pctChange": -0.96,
+      "pctChange": -1.13,
       "isForex": true
     },
     {
       "name": "100 HKD to EUR",
-      "current": 0.1183,
+      "current": 0.1188,
       "prev5d": 0.118,
-      "pctChange": 0.31,
+      "pctChange": 0.69,
       "isForex": true
     }
   ],
   "news": [
+    {
+      "category": "WORLD",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "snippet": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "snippet": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "snippet": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "snippet": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+      "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "snippet": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "snippet": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "snippet": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "snippet": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "snippet": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15,  will face the charges in a family court for the fatal attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Japanese choose 'storm' as nation's word of the year",
+      "snippet": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "snippet": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "snippet": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "snippet": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "snippet": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "snippet": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Thousands dress up as Santa for annual Mexico City race",
+      "snippet": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
+      "link": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "snippet": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+      "snippet": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+      "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "snippet": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+      "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "snippet": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "snippet": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "snippet": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Trade wars, real wars and the economics of the G20",
+      "snippet": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "snippet": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "snippet": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "snippet": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Would you charge guests for a Christmas meal?",
+      "snippet": "Hosting friends and family at Christmas can be expensive. We ask Londoners how they split the costs.",
+      "link": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Christmas easier for families in need thanks to donations, charity says",
+      "snippet": "A charity in Lancashire says they have collected more than 10,000 Christmas donations for children.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "What's happening with BP's sell-off in the North Sea?",
+      "snippet": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+      "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "Woman wins a shop rent-free for a year",
+      "snippet": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. Bu",
+      "link": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "BUSINESS",
+      "title": "The Interview",
+      "snippet": "Booking.com CEO Glenn Fogel on how rising costs are reshaping international travel.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8kmb?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "TECH",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "snippet": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "TECH",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "snippet": "Perplexity's pivot to enterprise AI is working.",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "snippet": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "snippet": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "snippet": "The partnership kicks off with fan videos about Avengers: Doomsday; select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "snippet": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "snippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "snippet": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "snippet": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
+    {
+      "category": "TECH",
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "snippet": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+      "link": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "date": "2026-12-14",
+      "source": "techcrunch.com"
+    },
     {
       "category": "WORLD",
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -63,6 +415,14 @@
     },
     {
       "category": "WORLD",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "snippet": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-13",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "WORLD",
       "title": "A year on from Bondi shooting, a divided Australia looks for hope",
       "snippet": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
       "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
@@ -71,65 +431,9 @@
     },
     {
       "category": "WORLD",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "snippet": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "TV actor Lee Majors dies aged 87",
-      "snippet": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "snippet": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "snippet": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "snippet": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "snippet": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "snippet": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-      "snippet": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-      "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "title": "Should India's bank customers be worried about their money?",
+      "snippet": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13",
       "source": "feeds.bbci.co.uk"
     },
@@ -142,10 +446,10 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "WORLD",
-      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-      "snippet": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "category": "BUSINESS",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "snippet": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13",
       "source": "feeds.bbci.co.uk"
     },
@@ -167,14 +471,6 @@
     },
     {
       "category": "BUSINESS",
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "snippet": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
       "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
       "snippet": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
       "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
@@ -186,14 +482,6 @@
       "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
       "snippet": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
       "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Too few applying for £350 heating subsidy, says MP",
-      "snippet": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13",
       "source": "feeds.bbci.co.uk"
     },
@@ -224,7 +512,7 @@
     {
       "category": "TECH",
       "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "snippet": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "snippet": "A 60-person Washington, D.C., group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
       "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
       "date": "2026-12-13",
       "source": "techcrunch.com"
@@ -239,9 +527,9 @@
     },
     {
       "category": "TECH",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
       "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "date": "2026-12-13",
       "source": "techcrunch.com"
     },
@@ -252,78 +540,6 @@
       "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "date": "2026-12-13",
       "source": "techcrunch.com"
-    },
-    {
-      "category": "WORLD",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "snippet": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "snippet": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "snippet": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "snippet": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "snippet": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "snippet": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "snippet": "A number of people are dead and hundreds injured, local officials say.",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "snippet": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-      "snippet": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "category": "BUSINESS",
@@ -342,22 +558,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "BUSINESS",
-      "title": "Free kids' Christmas events at 'challenging time'",
-      "snippet": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Food bank fears closure could lead to shoplifting",
-      "snippet": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
-      "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "TECH",
       "title": "Tech Now",
       "snippet": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
@@ -372,118 +572,6 @@
       "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
       "date": "2026-12-12",
       "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "snippet": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "snippet": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "snippet": "OpenAI reportedly missed most of its revenue targets in November.",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "The best apps for tracking your reading and discovering new books",
-      "snippet": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
-      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-      "snippet": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-      "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "date": "2026-12-12",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "WORLD",
-      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-      "snippet": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-      "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "snippet": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "snippet": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-      "snippet": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
-      "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-      "snippet": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "WORLD",
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-      "snippet": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-      "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "category": "BUSINESS",
@@ -574,14 +662,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "BUSINESS",
-      "title": "We are championing 'overlooked' independent businesses",
-      "snippet": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
-      "link": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "TECH",
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "snippet": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
@@ -603,46 +683,6 @@
       "snippet": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
       "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-11",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "TECH",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "snippet": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "date": "2026-12-11",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "snippet": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "date": "2026-12-11",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "snippet": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-      "date": "2026-12-11",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "TECH",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "snippet": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "date": "2026-12-11",
-      "source": "techcrunch.com"
-    },
-    {
-      "category": "WORLD",
-      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-      "snippet": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -671,54 +711,6 @@
     },
     {
       "category": "BUSINESS",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "snippet": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "snippet": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
-      "snippet": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "snippet": "US inflation eased slightly in November due to lower petrol prices.",
-      "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "snippet": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Gatwick Airport announces £7bn investment",
-      "snippet": "The airport's chief executive says this is the largest investment in Gatwick's history.",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
       "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
       "snippet": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
       "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
@@ -727,81 +719,9 @@
     },
     {
       "category": "BUSINESS",
-      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-      "snippet": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-      "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "What Jensen Huang's $1 Nvidia salary actually means",
-      "snippet": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\". After returning to lead the company he co-founded, Huang agree",
-      "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "TECH",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "snippet": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "TECH",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "snippet": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "TECH",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "snippet": "The airport is now warning passengers to be on alert for scam calls or emails.",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "snippet": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
       "title": "A resurgence for the soap that grows on trees",
       "snippet": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
       "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "snippet": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-      "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "BUSINESS",
-      "title": "Are you eligible for a £10 Christmas bonus?",
-      "snippet": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
-      "link": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-09",
       "source": "feeds.bbci.co.uk"
     },
