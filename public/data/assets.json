@@ -1,44 +1,44 @@
 [
   {
     "name": "Bitcoin (USD)",
-    "current": 45248.7812,
-    "prev5d": 46876.6289,
-    "pctChange": -3.47,
+    "current": 44091.3789,
+    "prev5d": 46930.4453,
+    "pctChange": -6.05,
     "isForex": false
   },
   {
     "name": "Gold Futures",
-    "current": 3724.8999,
-    "prev5d": 3797.1001,
-    "pctChange": -1.9,
+    "current": 3676.5,
+    "prev5d": 3801.8,
+    "pctChange": -3.3,
     "isForex": false
   },
   {
     "name": "Crude Oil WTI",
-    "current": 76.12,
-    "prev5d": 82.29,
-    "pctChange": -7.5,
+    "current": 78.72,
+    "prev5d": 82.01,
+    "pctChange": -4.01,
     "isForex": false
   },
   {
     "name": "100 HKD to CNY",
-    "current": 0.8552,
-    "prev5d": 0.8508,
-    "pctChange": 0.51,
+    "current": 0.8561,
+    "prev5d": 0.8522,
+    "pctChange": 0.45,
     "isForex": true
   },
   {
     "name": "100 JPY to HKD",
-    "current": 0.0482,
-    "prev5d": 0.0489,
-    "pctChange": -1.42,
+    "current": 0.0481,
+    "prev5d": 0.0487,
+    "pctChange": -1.33,
     "isForex": true
   },
   {
     "name": "100 HKD to EUR",
-    "current": 0.1185,
-    "prev5d": 0.1174,
-    "pctChange": 0.96,
+    "current": 0.1196,
+    "prev5d": 0.1175,
+    "pctChange": 1.74,
     "isForex": true
   }
 ]
