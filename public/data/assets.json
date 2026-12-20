@@ -1,9 +1,9 @@
 [
   {
     "name": "Bitcoin (USD)",
-    "current": 47098.7617,
-    "prev5d": 45696.6406,
-    "pctChange": 3.07,
+    "current": 46210.8008,
+    "prev5d": 44234.3945,
+    "pctChange": 4.47,
     "isForex": false
   },
   {
@@ -15,9 +15,9 @@
   },
   {
     "name": "Crude Oil WTI",
-    "current": 81.25,
+    "current": 80.69,
     "prev5d": 77.2,
-    "pctChange": 5.25,
+    "pctChange": 4.52,
     "isForex": false
   },
   {
@@ -29,16 +29,16 @@
   },
   {
     "name": "100 JPY to HKD",
-    "current": 0.0485,
+    "current": 0.0482,
     "prev5d": 0.0485,
-    "pctChange": 0.06,
+    "pctChange": -0.64,
     "isForex": true
   },
   {
     "name": "100 HKD to EUR",
-    "current": 0.1196,
+    "current": 0.1195,
     "prev5d": 0.1184,
-    "pctChange": 1.01,
+    "pctChange": 0.96,
     "isForex": true
   }
 ]
