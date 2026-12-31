@@ -1,27 +1,227 @@
 [
   {
     "category": "WORLD",
-    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "snippet": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "title": "'The toughest year for Cubans' - BBC reports from Havana",
+    "snippet": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "snippet": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "snippet": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "source": "feeds.bbci.co.uk"
   },
   {
     "category": "WORLD",
-    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "snippet": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
+    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "snippet": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
     "source": "feeds.bbci.co.uk"
   },
   {
     "category": "WORLD",
-    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "snippet": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
     "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "snippet": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "snippet": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "snippet": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+    "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Former Liberia vice-president ordered back to prison over drug charges",
+    "snippet": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+    "snippet": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "snippet": "The latest attacks have drawn condemnation from countries around the world.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+    "snippet": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "'This is no way to live': Cubans call for change after US strikes",
+    "snippet": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "snippet": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "WORLD",
+    "title": "Why has the US banned Chinese cars?",
+    "snippet": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "BUSINESS",
+    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+    "snippet": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "BUSINESS",
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "snippet": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "BUSINESS",
+    "title": "Bet365 boss gets £276m payout but profits fall",
+    "snippet": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "BUSINESS",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "snippet": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31",
+    "source": "feeds.bbci.co.uk"
+  },
+  {
+    "category": "TECH",
+    "title": "AI is coming up with math that even experts find strange",
+    "snippet": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "date": "2026-12-31",
+    "source": "techcrunch.com"
+  },
+  {
+    "category": "TECH",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "snippet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "date": "2026-12-31",
+    "source": "techcrunch.com"
+  },
+  {
+    "category": "TECH",
+    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+    "snippet": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+    "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+    "date": "2026-12-31",
+    "source": "techcrunch.com"
+  },
+  {
+    "category": "TECH",
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "snippet": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+    "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "date": "2026-12-31",
+    "source": "techcrunch.com"
+  },
+  {
+    "category": "TECH",
+    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "snippet": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+    "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "date": "2026-12-31",
+    "source": "techcrunch.com"
   },
   {
     "category": "WORLD",
@@ -41,25 +241,9 @@
   },
   {
     "category": "WORLD",
-    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "snippet": "The latest attacks have drawn condemnation from countries around the world.",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "WORLD",
-    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "snippet": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "WORLD",
-    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "snippet": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "snippet": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-30",
     "source": "feeds.bbci.co.uk"
   },
@@ -129,22 +313,6 @@
   },
   {
     "category": "WORLD",
-    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-    "snippet": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "WORLD",
-    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-    "snippet": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "WORLD",
     "title": "Watch: On the ground in Cuba after US strikes",
     "snippet": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
     "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
@@ -177,17 +345,17 @@
   },
   {
     "category": "WORLD",
-    "title": "The end of the world? Why some experts are worried - and others aren't",
-    "snippet": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "snippet": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-30",
     "source": "feeds.bbci.co.uk"
   },
   {
     "category": "WORLD",
-    "title": "'The space mission that's kept me awake at night'",
-    "snippet": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "snippet": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-30",
     "source": "feeds.bbci.co.uk"
   },
@@ -200,10 +368,10 @@
     "source": "feeds.bbci.co.uk"
   },
   {
-    "category": "WORLD",
-    "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-    "snippet": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-    "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+    "category": "BUSINESS",
+    "title": "The end of the world? Why some experts are worried - and others aren't",
+    "snippet": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-30",
     "source": "feeds.bbci.co.uk"
   },
@@ -278,14 +446,6 @@
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "date": "2026-12-30",
     "source": "techcrunch.com"
-  },
-  {
-    "category": "WORLD",
-    "title": "US strike on Havana in maps and images",
-    "snippet": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-29",
-    "source": "feeds.bbci.co.uk"
   },
   {
     "category": "BUSINESS",
@@ -424,46 +584,6 @@
     "source": "feeds.bbci.co.uk"
   },
   {
-    "category": "TECH",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "date": "2026-12-28",
-    "source": "techcrunch.com"
-  },
-  {
-    "category": "TECH",
-    "title": "Can a word-guessing game keep AI under control?",
-    "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "date": "2026-12-28",
-    "source": "techcrunch.com"
-  },
-  {
-    "category": "TECH",
-    "title": "Megaspeed now faces criminal charges in Singapore",
-    "snippet": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. ",
-    "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-    "date": "2026-12-28",
-    "source": "techcrunch.com"
-  },
-  {
-    "category": "TECH",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "date": "2026-12-28",
-    "source": "techcrunch.com"
-  },
-  {
-    "category": "TECH",
-    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-    "snippet": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-    "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-    "date": "2026-12-28",
-    "source": "techcrunch.com"
-  },
-  {
     "category": "BUSINESS",
     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
     "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
@@ -484,14 +604,6 @@
     "title": "Record rush to court before no-fault evictions ended",
     "snippet": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
     "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-27",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "BUSINESS",
-    "title": "The woman who went from bankruptcy to helping others with money woes",
-    "snippet": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-    "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-27",
     "source": "feeds.bbci.co.uk"
   },
@@ -528,7 +640,7 @@
     "source": "feeds.bbci.co.uk"
   },
   {
-    "category": "BUSINESS",
+    "category": "TECH",
     "title": "China warns of global economic chaos over US chip law",
     "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -576,14 +688,6 @@
     "source": "feeds.bbci.co.uk"
   },
   {
-    "category": "BUSINESS",
-    "title": "Giant airship company goes into administration",
-    "snippet": "The company says it has been unable to secure the necessary funding to take it into production.",
-    "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
     "category": "TECH",
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "snippet": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
@@ -600,43 +704,11 @@
     "source": "feeds.bbci.co.uk"
   },
   {
-    "category": "BUSINESS",
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "snippet": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-23",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "BUSINESS",
+    "category": "TECH",
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
     "snippet": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-23",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "BUSINESS",
-    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    "snippet": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-    "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-23",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "BUSINESS",
-    "title": "Why TV prices are beating inflation",
-    "snippet": "When most things are getting more expensive, televisions have become better value. Why is that?",
-    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-23",
-    "source": "feeds.bbci.co.uk"
-  },
-  {
-    "category": "BUSINESS",
-    "title": "Festive 1p supermarket veg sale causes farmer fury",
-    "snippet": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22",
     "source": "feeds.bbci.co.uk"
   },
   {
